@@ -1,4 +1,4 @@
-# fknlej — for the fucking legends
+# fknlej
 
 clothing brand website — est. 2026
 
