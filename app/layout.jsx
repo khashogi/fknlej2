@@ -3,7 +3,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 
 export const metadata = {
-  title: 'fknlej — for the fucking legends',
+  title: 'be a fknlej',
   description: 'clothing for the relentless. grit. determination. absolute achievement.',
 };
 
